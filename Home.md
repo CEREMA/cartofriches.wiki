@@ -14,7 +14,7 @@ Un autre est de connaître la technologie Shiny utilisée pour l'appli :
 
 ## 🏭 Qu'est-ce que la donnée Friches de Cartofriches ?
 [La donnée présente dans Cartofriches a été publiée sur data.gouv.fr](https://www.data.gouv.fr/fr/datasets/sites-references-dans-cartofriches/)  
-Il s'agit d'un retraitement de bases de données [BASIAS](https://www.data.gouv.fr/fr/datasets/inventaire-des-sites-pollues/) et [BASOL](https://www.data.gouv.fr/fr/datasets/base-des-sols-pollues/) publiées par le "collectif Lou Dupont"     
+Il s'agit d'un retraitement de bases de données [BASIAS](https://www.data.gouv.fr/fr/datasets/inventaire-des-sites-pollues/) et [BASOL](https://www.data.gouv.fr/fr/datasets/base-des-sols-pollues/) publié par le ["Collectif Lou Dupont"](https://github.com/lou-dupont/)     
 
 [Un dictionnaire de variables permet de comprendre la donnée
 ](Dictionnaire-de-variables)
