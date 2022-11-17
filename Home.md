@@ -42,7 +42,7 @@ Niveaux de zoom (à écrire)
 [Mise à jour de la légende](legende)  
 
 ### Navigation
-[Recherche d'adresse](adresse)  
+[Recherche d'adresse](Adresse)  
 Récupération de la localisation depuis l'URL (à écrire)  
 Aller à la friche la plus proche (à écrire)  
 
