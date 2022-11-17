@@ -5,9 +5,8 @@ Cette page liste les différents champs utilisés dans l'application Cartofriche
 Champ | Description
  -- | --
 site_numero | Code su site
-activite_libelle | Activité du site
-activite_code | code d'activité (pas affiché dans le formulaire) 
-activite_code |
+activite_libelle | Ancienne activité du site (libellé)
+activite_code | Ancienne activité du site (code)
 surf_tup | Surface (de l'unité de propriété)
 loc_adresse  | Adresse
 nom_commune  | Commune 
