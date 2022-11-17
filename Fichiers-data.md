@@ -18,4 +18,6 @@ La fonction `load_data()` du script [load_data.R](https://github.com/CEREMA/cart
 Cette fonction est appelée dans `server.R`  ([Voir](https://github.com/CEREMA/cartofriches/blob/v1/shinyapp/server.R#L3))
 
 # Statistiques
-Les statistiques régionales et départementales, telles qu'affichées sur Cartofriches au lancement de la carte sont dans le dossier `stats`. Les fichiers sont `deps.pts.rds` et `regs.pts.rds`
+Les statistiques régionales et départementales, telles qu'affichées sur Cartofriches au lancement de la carte sont dans le dossier `stats`. 
+
+Les fichiers sont `deps.pts.rds` et `regs.pts.rds`
