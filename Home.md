@@ -27,7 +27,7 @@ Il s'agit d'un retraitement de bases de données [BASIAS](https://www.data.gouv.
 Ici, vous apprendrez comment lier le code et les éléments présents dans l'interface.
 
 [Où sont les champs de la base de données dans la fiche d'identité du site](Champs-dans-l'interface)  
-[Composants de l'interface avec leurs noms tels qu'écrits dans le code](Composants-interface)
+[Composants de l'interface avec leurs noms tels qu'écrits dans le code](Interface)
 
 ## 💡 Le code expliqué au travers de différents cas d'usages
 Ici, vous saurez comment le code fonctionne au travers de différents cas d'usages.
