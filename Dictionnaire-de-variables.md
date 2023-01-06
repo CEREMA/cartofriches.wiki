@@ -1,3 +1,5 @@
+![Cerema](https://cerema.app.box.com/file/922062665627?s=tml6llhww8rvzuap9tpwg67k23ux1gkj)
+
 Cette page liste les différents champs utilisés dans l'application Cartofriches pour les données friches, soit ceux de la donnée `data/f.xy.rds` et deux de la donnée `data/f.tup.rds`, sachant que les fichiers source `f.xy.rds` et `f.tup.rds` ont la même structure.
 
 # Infos générales
