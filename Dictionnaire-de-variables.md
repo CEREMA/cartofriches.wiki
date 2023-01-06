@@ -1,5 +1,3 @@
-![](www/logo.png)
-
 Cette page liste les différents champs utilisés dans l'application Cartofriches pour les données friches, soit ceux de la donnée `data/f.xy.rds` et deux de la donnée `data/f.tup.rds`, sachant que les fichiers source `f.xy.rds` et `f.tup.rds` ont la même structure.
 
 # Infos générales
