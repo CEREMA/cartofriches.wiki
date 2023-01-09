@@ -105,5 +105,3 @@ source_r | Nom de la source harmonisée
 
 # À propos
 [On trouve également le dictionnaire des variables sur le site data.gouv.fr où sont publiées les données](https://www.data.gouv.fr/fr/datasets/r/70850c6a-eb20-45c3-bb20-c2ee00eb69da)
-
-[Cette page décrit où se trouve chaque champ dans l'interface](https://gitlab.cerema.fr/mathieu.rajerison/recensement_friches/-/wikis/Champs-dans-l'interface)
