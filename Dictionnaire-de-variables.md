@@ -24,7 +24,7 @@ activite_libelle | Libellés des anciennes activité du site
 activite_code | Codes des anciennes activité du site, suivant la nomenclature d'activités française
 activite_fin_annee | Année de fin d'activité
 unite_fonciere_surface | Surface (de l'unité de propriété)
-site__surface | Surface du site calculée à partir de sa géométrie
+site_surface | Surface du site calculée à partir de sa géométrie
 
 # Identifiants parcellaires
 
