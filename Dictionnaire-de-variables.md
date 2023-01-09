@@ -1,116 +1,107 @@
-Cette page liste les différents champs utilisés dans l'application Cartofriches pour les données friches, soit ceux de la donnée `data/f.xy.rds` et deux de la donnée `data/f.tup.rds`, sachant que les fichiers source `f.xy.rds` et `f.tup.rds` ont la même structure.
+Cette page liste les différents champs utilisés dans l'application Cartofriches pour les données friches.
 
 # Infos générales
 
 Champ | Description
  -- | --
 site_numero | Code du site
-activite_libelle | Ancienne activité du site (libellé)
-activite_code | Ancienne activité du site (code)
-surf_tup | Surface (de l'unité de propriété)
-loc_adresse  | Adresse
-nom_commune  | Commune 
-idcom | Code INSEE de la commune
 site_nom | Nom du site
-url_fiche | URL de la fiche BASOL ou BASIAS
-typo_geom | typologie de la géométrie (provenance UF ou observatoire local)
-zone_implantation | Zone d'implantation du site (utilisé dans zones_implantation2
+site_type | Type de site
+site_adresse  | Adresse du site
+comm_nom  | Nom de la commune d'implantation du site
+comm_insee | Code INSEE de la commune d'implantation du site
+dep | Code INSEE du département
+site_identif_date | Date d'identification du site
+site_actu_date | Date de dernière actualisation des informations sur le site
+site_occupation | Description de l'occupation du site
+site_url | URL du site, ou de la fiche BASOL ou BASIAS
+site_url_ademe | URL de la fiche lorsque le site a fait l'objet d'une intervention de l'ADEME
+site_securite | Description du (des) type(s) de sécurisation
+site_statut | Statut du site au regard de son état de friche et d'un éventuel projet de reconversion
+site_numero_basias | Numéro BASIAS du site, le cas échéant
+site_numero_basol | Numéro BASOL du site, le cas échéant
+activite_libelle | Libellés des anciennes activité du site
+activite_code | Codes des anciennes activité du site, suivant la nomenclature d'activités française
+activite_fin_annee | Année de fin d'activité
+unite_fonciere_surface | Surface (de l'unité de propriété)
+site__surface | Surface du site calculée à partir de sa géométrie
 
 # Identifiants parcellaires
 
-Champ | Description | Utilisé dans
- -- | -- | --
-idpar_histo | Identifiant parcellaire | Références cadastrales
-idpar_geo | Identifiant parcellaire | Références cadastrales
-idpar_tup | Identifiant parcellaire | Références cadastrales
-
-`idpar_histo` prend le pas sur `idpar_geo` qui prend le pas sur `idpar_tup`
-
-`ref_cad` est une variable calculée dans l'appli pour avoir les références cadastrales
-
-```
-coalesce(f$idpar_histo, f$idpar_geo, f$idpar_tup)
-```
+Champ | Description
+ -- | --
+l_idpar | Identifiant parcellaire
+l_idtup | Identifiant parcellaire des tup
 
 # Urbanisme
 
 Champ | Description
  -- | --
-zone_cnig| Zone CNIG
-libzone | Libellé de la zone
-destdomi | Destination dominante
-datappro | Document approuvé le
-docurba | Type de document d'urbanisme
+urba_doc_type | Type de document d'urbanisme
+urba_zone_type| Type de zone d'urbanisme
+urba_zone_lib | Libellé de la zone
+urba_zone_formdomi | Forme dominante de la zone d'urbanisme
+urba_zone_formdomi_txt | Forme dominante de la zone d'urbanisme en format texte
+urba_datappro | Date d'approbation du document d'urbanisme
+desserte_distance_route | Distance d'accès aux réseaux routier
+desserte_distance_ferroviaire | Distance d'accès aux réseaux ferroviaire
+desserte_distance_fluvial | Distance d'accès aux réseaux fluvial
+desserte_distance_maritime | Distance d'accès aux réseaux maritime
+desserte_commentaire | Appréciation textuelle au sujet de la desserte du site ou, au contraire de son niveau d'enclavement
 
 # Pollution
 
 Champ | Description
  -- | --
-annee_pollution | Année de constation de la pollution 
-risque_pollution | Risques de pollution
-pollution | Pollution 
-site_en_securite | Site en sécurité
-comment_depollution | Fiches de dépollution
-origine_pollution | Origine de la pollution 
-type_sol | Type de sol
+sol_pollution_annee | Année de constation de la pollution dans BASOL
+sol_pollution_existe | Existence de pollution du sol
+sol_pollution_origine | Origine de la pollution du sol
+sol_pollution_commentaire | Commentaire décrivant la pollution, le cas échéant
+sol_depollution_fiche | Lien vers la fiche de dépollution si elle est présente dans BASOL
 
 # Bâti
 
 Champ | Description
  -- | --
-jdatat | Date de l'acte de mutation
-nb_bati | Nombre de bâtiments
-jannatmin | Année du local le plus ancien
-jannatmax | Année du local le plus récent
+bati_type | Type de bâtiments présents dans le périmètre de la friche
+bati_nombre | Nombre de bâtiments présents dans le périmètre de la friche
+bati_surface | Surface de plancher totale des bâtiments (m²)
+date_mutation | Date de l'acte de mutation
+local_ancienne_annee | Année de construction du local le plus ancien
+local_recent_annee | Année de construction du local le plus récent
+bati_pollution | Pollution connue dans les bâtiments
+bati_vacance | Etat de vacance des bâtiments
+bati_patrimoine | Présence de bâtiment de valeur patrimoniale
+bati_etat | Etat de dégration des bâtiments
 
-# Projet
-
-Champ | Description
- -- | --
-projet | Existence d'un projet
 
 # Propriété
-Champ | Description | Utilisation dans
- -- | -- | --
-proprietaire_nom | Nom de l'ancien propriétaire | Ancien propriétaire
-proprietaire_qualite | Type de l'ancien propriétaire | Ancien propriétaire
-ddenom | Type de propriétaire actuel | Propriétaire actuel
-typprop | Type de propriétaire actuel |
+Champ | Description
+ -- | --
+proprio_type | type de propriétaire actuel dans les fichiers fonciers suivant la classification de personne morale niveau 3
+l_catpro3txt | type de propriétaire actuel dans les fichiers fonciers suivant la classification de personne morale niveau 3 en format texte
+proprio_nom | Nom du propriétaire actuel dans les fichiers fonciers (s'il s'agit d'une personne morale)
+proprio_personne | Indique s'il s'agit d'une personne physique ou morale
 
 # Source & Producteur 
 
 Champ | Description
  -- | --
-source | Génère source_r : Source de la donnée (observatoire, MTES,...)
-url_source | URL de la donnée source (du site web de l'observatoire, par ex.)
-producteur | 
-contact |
+source_nom | Nom de la source ayant permis l’identification du site
+source_producteur | Identification du producteur de la donnée
+source_url | URL de la source d'information
+source_contact | Adresse mail de la structure ayant fourni l'information sur le site
+
 
 # Champs calculés
 Si des champs sont natifs, issus soit de BASIAS/BASOL, soit des fichiers fonciers, d'autres sont **calculés** dans l'application Cartofriches. 
 
-| variable| description |
-| ------ | ------ |
-| long | |
-| lat | |
-| checked | site qualifié (soit par street view (friches roulette)), soit issu d'un observatoire|
-| is_observatoire | dit si le site est issu d'un observatoire ou pas|
-| is_aap | La donnée provient de l'AAP |
-| is_limesurvey | La donnée provient de LimeSurvey |
-| layerId | identifiant utile afin d'identifier une entité dans Leaflet|
-| source_r | source harmonisée|
-| surface | surface du site calculée via la fonction st_area|
-| zones_implantation2 | retraitement du champ zone_implantation|
-
-# Friche ou pas friche
-
-Ces indications proviennent du fichier de votes de friches-wheel
-
-Champ | Description
- -- | --
-est_friche | Nb de votes 'Ce site est une friche'
-est_pas_friche | Nb de votes 'Ce site n'est pas une friche'
-je_sais_pas_friche | Nb de votes 'Je ne parviens pas à déterminer si site est une friche'
+variable| description
+------ | ------
+Long | Longitude
+Lat | Latitude
+geom | Géométrie
+source_r | Nom de la source harmonisée
 
 # À propos
 [On trouve également le dictionnaire des variables sur le site data.gouv.fr où sont publiées les données](https://www.data.gouv.fr/fr/datasets/r/70850c6a-eb20-45c3-bb20-c2ee00eb69da)
