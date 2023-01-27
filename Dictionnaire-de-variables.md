@@ -4,7 +4,7 @@ Cette page liste les différents champs utilisés dans l'application Cartofriche
 
 Champ | Description
  -- | --
-site_numero | Code du site
+site_id | Identifiant du site
 site_nom | Nom du site
 site_type | Type de site
 site_adresse  | Adresse du site
@@ -15,7 +15,7 @@ site_identif_date | Date d'identification du site
 site_actu_date | Date de dernière actualisation des informations sur le site
 site_occupation | Description de l'occupation du site
 site_url | URL du site, ou de la fiche BASOL ou BASIAS
-site_url_ademe | URL de la fiche lorsque le site a fait l'objet d'une intervention de l'ADEME
+site_ademe_url | URL de la fiche lorsque le site a fait l'objet d'une intervention de l'ADEME
 site_securite | Description du (des) type(s) de sécurisation
 site_statut | Statut du site au regard de son état de friche et d'un éventuel projet de reconversion
 site_numero_basias | Numéro BASIAS du site, le cas échéant
@@ -30,7 +30,7 @@ site_surface | Surface du site calculée à partir de sa géométrie
 
 Champ | Description
  -- | --
-l_idpar | Identifiant parcellaire
+unite_fonciere_refcad | Identifiant parcellaire
 l_idtup | Identifiant parcellaire des tup
 
 # Urbanisme
@@ -100,7 +100,7 @@ variable| description
 ------ | ------
 Long | Longitude
 Lat | Latitude
-geom | Géométrie
+geomsurf | Géométrie
 source_r | Nom de la source harmonisée
 
 # À propos
