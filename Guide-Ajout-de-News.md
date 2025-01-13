@@ -2,7 +2,7 @@
 
 Les actus sont affichées au lancement de l'application Cartofriches sous la forme d'un carroussel
 
-![](images\actus\0%20cartofriches.png)
+![](images\actus\0_cartofriches.png)
 
 La fonction **SlickR** est utilisée pour créer ce carroussel.
 
@@ -12,23 +12,23 @@ La fonction **SlickR** est utilisée pour créer ce carroussel.
 
 - Verser à la racine la vignette via le bouton **"Add file"**
 
-- ![]('images\actus\1 upload.png')
+- ![]('images\actus\1_upload.png')
 
 - **Committer** le changement
 
-- ![](images\actus\2 commit.png)
+- ![](images\actus\2_commit.png)
 
 - Aller dans le fichier [actus.yaml](https://github.com/CEREMA/cartofriches/blob/5_actus/shinyapp/www/actus/actus.yaml)
 
 - **Modifier** le fichier avec le crayon
 
-- ![](images\actus\3 edit.png)
+- ![](images\actus\3_edit.png)
 
 - Pour ajouter une actu, copier un élément et ajouter à la suite
 
 - Voici un exemple
 
-- ![](images\actus\4 modele actu.png)
+- ![](images\actus\4_modele_actu.png)
 
   ```
   - actu3:
