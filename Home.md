@@ -47,3 +47,6 @@ Récupération de la localisation depuis l'URL (à écrire)
 Aller à la friche la plus proche (à écrire)  
 
 [Voici les librairies utilisées dans l'application](Librairies)
+
+## 🗞 Comment ajouter une actu
+[Comment ajouter une actu](https://github.com/CEREMA/cartofriches/wiki/Guide-Ajout-de-News)
