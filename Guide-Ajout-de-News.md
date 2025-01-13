@@ -2,7 +2,7 @@
 
 Les actus sont affichées au lancement de l'application Cartofriches sous la forme d'un carroussel
 
-![](images\actus\0_cartofriches.png)
+![](images/actus/0_cartofriches.png)
 
 La fonction **SlickR** est utilisée pour créer ce carroussel.
 
