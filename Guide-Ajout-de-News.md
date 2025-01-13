@@ -50,4 +50,4 @@ La fonction **SlickR** est utilisée pour créer ce carroussel.
 
 ----
 
-Voir le **notebook 6** qui prépare la lecture du YAML
+[Voir le **notebook 6** qui prépare la lecture du YAML](https://github.com/CEREMA/cartofriches/blob/5_actus/notebooks/6-Test%20Actus%20YAML.Rmd)
