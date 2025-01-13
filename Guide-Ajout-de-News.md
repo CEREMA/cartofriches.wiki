@@ -12,7 +12,7 @@ La fonction **SlickR** est utilisée pour créer ce carroussel.
 
 - Verser à la racine la vignette via le bouton **"Add file"**
 
-- ![]('images\actus\1_upload.png')
+- ![](images\actus\1_upload.png)
 
 - **Committer** le changement
 
