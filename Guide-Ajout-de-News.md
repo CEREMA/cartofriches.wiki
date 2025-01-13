@@ -12,23 +12,23 @@ La fonction **SlickR** est utilisée pour créer ce carroussel.
 
 - Verser à la racine la vignette via le bouton **"Add file"**
 
-- ![](images\actus\1_upload.png)
+- ![](images/actus/1_upload.png)
 
 - **Committer** le changement
 
-- ![](images\actus\2_commit.png)
+- ![](images/actus/2_commit.png)
 
 - Aller dans le fichier [actus.yaml](https://github.com/CEREMA/cartofriches/blob/5_actus/shinyapp/www/actus/actus.yaml)
 
 - **Modifier** le fichier avec le crayon
 
-- ![](images\actus\3_edit.png)
+- ![](images/actus/3_edit.png)
 
 - Pour ajouter une actu, copier un élément et ajouter à la suite
 
 - Voici un exemple
 
-- ![](images\actus\4_modele_actu.png)
+- ![](images/actus/4_modele_actu.png)
 
   ```
   - actu3:
@@ -51,12 +51,3 @@ La fonction **SlickR** est utilisée pour créer ce carroussel.
 ----
 
 Voir le **notebook 6** qui prépare la lecture du YAML
-
-
-
-
-
-
-
-
-
